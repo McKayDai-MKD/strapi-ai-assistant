@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_theme_dynamic_configs",
+  "modelName": "dynamic-config",
+  "uid": "mckay-ai.theme.dynamic-config",
+  "category": "mckay-ai",
+  "info": {
+    "displayName": "Dynamic Config"
+  },
+  "options": {},
+  "attributes": {
+    "ConfigKey": {
+      "type": "string",
+      "required": true
+    },
+    "ConfigDescription": {
+      "type": "text"
+    },
+    "ConfigValue": {
+      "type": "text",
+      "required": true
+    }
+  },
+  "config": {}
+}

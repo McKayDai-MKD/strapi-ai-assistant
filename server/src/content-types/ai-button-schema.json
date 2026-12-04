@@ -1,0 +1,45 @@
+{
+  "kind": "collectionType",
+  "collectionName": "ai_button",
+  "info": {
+    "singularName": "ai-button",
+    "pluralName": "ai-buttons",
+    "displayName": "[McKayAI]AI按钮配置"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "ButtonText": {
+      "type": "string"
+    },
+    "WorkflowConfig": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "plugin::mckay-ai.workflow-config"
+    },
+    "BusinessConfig": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "plugin::mckay-ai.ai-define"
+    },
+    "Sort": {
+      "type": "integer"
+    },
+    "UID": {
+      "type": "string",
+      "required": true
+    },
+    "Position": {
+      "type": "enumeration",
+      "enum": ["list-view", "edit-view"],
+      "required": true
+    },
+    "Width": {
+      "type": "enumeration",
+      "enum": ["Full", "Fit Text"],
+      "required": true
+    }
+  }
+}

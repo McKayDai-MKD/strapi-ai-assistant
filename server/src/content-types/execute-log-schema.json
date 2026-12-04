@@ -1,0 +1,29 @@
+{
+  "kind": "collectionType",
+  "collectionName": "execute-logs",
+  "info": {
+    "singularName": "execute-log",
+    "pluralName": "execute-logs",
+    "displayName": "[McKayAI]AI执行日志"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "execute_type": {
+      "type": "string",
+      "required": true
+    },
+    "execute_status": {
+      "type": "string",
+      "required": true
+    },
+    "parameters": {
+      "type": "json"
+    },
+    "running_workflow_latest_info": {
+      "type": "json"
+    }
+  }
+}

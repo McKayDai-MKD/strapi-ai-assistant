@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_uicomponent_properties",
+  "modelName": "property",
+  "uid": "mckay-ai.uicomponent.property",
+  "category": "mckay-ai",
+  "info": {
+    "displayName": "PropertyNameValue"
+  },
+  "options": {},
+  "attributes": {
+    "PropertyName": {
+      "type": "string",
+      "required": true
+    },
+    "PropertyValue": {
+      "type": "text",
+      "required": true
+    }
+  },
+  "config": {}
+}

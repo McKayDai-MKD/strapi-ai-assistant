@@ -1,0 +1,54 @@
+{
+  "kind": "collectionType",
+  "collectionName": "translate_jobs",
+  "info": {
+    "singularName": "translate-job",
+    "pluralName": "translate-jobs",
+    "displayName": "[McKayAI]TranslateJob"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "FromLanguage": {
+      "type": "string"
+    },
+    "ToLanguage": {
+      "type": "string"
+    },
+    "CollectionKind": {
+      "type": "string"
+    },
+    "CollectionUID": {
+      "type": "string"
+    },
+    "SingularName": {
+      "type": "string"
+    },
+    "PluralName": {
+      "type": "string"
+    },
+    "JobStatus": {
+      "type": "string"
+    },
+    "JobStatusMoreInfo": {
+      "type": "string"
+    },
+    "ErrorType": {
+      "type": "string"
+    },
+    "ErrorMeta": {
+      "type": "json"
+    },
+    "SourceCollectionDocumentID": {
+      "type": "string"
+    },
+    "NewCreatedCollectionDocumentID": {
+      "type": "string"
+    },
+    "Meta": {
+      "type": "json"
+    }
+  }
+}

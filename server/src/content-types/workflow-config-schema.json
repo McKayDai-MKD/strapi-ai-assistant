@@ -1,0 +1,41 @@
+{
+  "kind": "collectionType",
+  "collectionName": "workflow-configs",
+  "info": {
+    "singularName": "workflow-config",
+    "pluralName": "workflow-configs",
+    "displayName": "[McKayAI]AI工作流参数配置"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "workflow_id": {
+      "type": "string",
+      "required": true
+    },
+    "workflow_type": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "DIFY-WORKFLOW",
+        "N8N-WORKFLOW(MANUALLY)",
+        "N8N-WORKFLOW(FORM)"
+      ]
+    },
+    "dify_base_url": {
+      "type": "string",
+      "required": true
+    },
+    "dify_token": {
+      "type": "string",
+      "required": true
+    },
+    "needed_arguments": {
+      "type": "json"
+    },
+    "description": {
+      "type": "text"
+    }
+  }
+}

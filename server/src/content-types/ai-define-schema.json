@@ -1,0 +1,27 @@
+{
+  "kind": "collectionType",
+  "collectionName": "ai_defines",
+  "info": {
+    "singularName": "ai-define",
+    "pluralName": "ai-defines",
+    "displayName": "[McKayAI]AI业务参数配置"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Title": {
+      "type": "string",
+      "required": true
+    },
+    "GenerateArticlePrompt": {
+      "type": "text",
+      "required": true
+    },
+    "SuggestionPrompt": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

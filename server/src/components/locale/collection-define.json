@@ -1,0 +1,37 @@
+{
+  "collectionName": "components_locale_collection_defines",
+  "modelName": "collection-define",
+  "uid": "mckay-ai.collection-define",
+  "category": "mckay-ai",
+  "info": {
+    "displayName": "CollectionDefine"
+  },
+  "options": {},
+  "attributes": {
+    "DisplayName": {
+      "type": "string"
+    },
+    "UID": {
+      "type": "string"
+    },
+    "ForceDoNotTranslateProperties": {
+      "type": "component",
+      "component": "mckay-ai.property",
+      "repeatable": true
+    },
+    "ConnectableProperties": {
+      "type": "component",
+      "component": "mckay-ai.connect-property",
+      "repeatable": true
+    },
+    "TranslateProperties": {
+      "type": "component",
+      "component": "mckay-ai.property",
+      "repeatable": true
+    },
+    "QueryParameters": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

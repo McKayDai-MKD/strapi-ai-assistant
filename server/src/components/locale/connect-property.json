@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_locale_connect_properties",
+  "modelName": "connect-property",
+  "uid": "mckay-ai.connect-property",
+  "category": "mckay-ai",
+  "info": {
+    "displayName": "Connect Property"
+  },
+  "options": {},
+  "attributes": {
+    "ConnectToUID": {
+      "type": "string",
+      "required": true
+    },
+    "PropertyNameType": {
+      "type": "enumeration",
+      "enum": [
+        "SingleObject",
+        "MultipleObjects"
+      ],
+      "default": "SingleObject",
+      "required": true
+    },
+    "Property": {
+      "type": "component",
+      "component": "mckay-ai.property",
+      "required": true,
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,84 @@
+{
+  "version": "0.1.0",
+  "keywords": [
+    "strapi",
+    "strapi-plugin",
+    "ai",
+    "dify",
+    "translation",
+    "content"
+  ],
+  "type": "commonjs",
+  "exports": {
+    "./package.json": "./package.json",
+    "./strapi-admin": {
+      "types": "./dist/admin/src/index.d.ts",
+      "source": "./admin/src/index.ts",
+      "import": "./dist/admin/index.mjs",
+      "require": "./dist/admin/index.js",
+      "default": "./dist/admin/index.js"
+    },
+    "./strapi-server": {
+      "types": "./dist/server/src/index.d.ts",
+      "source": "./server/src/index.ts",
+      "import": "./dist/server/index.mjs",
+      "require": "./dist/server/index.js",
+      "default": "./dist/server/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "strapi-plugin build",
+    "watch": "strapi-plugin watch",
+    "watch:link": "strapi-plugin watch:link",
+    "verify": "strapi-plugin verify",
+    "test:ts:front": "run -T tsc -p admin/tsconfig.json",
+    "test:ts:back": "run -T tsc -p server/tsconfig.json"
+  },
+  "dependencies": {
+    "prop-types": "^15.8.1",
+    "yup": "^1.7.1"
+  },
+  "devDependencies": {
+    "@ckeditor/ckeditor5-inspector": "^5.0.0",
+    "@strapi/design-system": "^2.0.1",
+    "@strapi/icons": "^2.0.0-rc.29",
+    "@strapi/sdk-plugin": "^5.3.2",
+    "@strapi/typescript-utils": "^5.23.4",
+    "@strapi/ui-primitives": "^2.0.0-rc.29",
+    "@strapi/utils": "^5.30.1",
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "prettier": "^3.6.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-intl": "^7.1.11",
+    "react-router-dom": "^6.30.1",
+    "styled-components": "^6.1.19",
+    "typescript": "^5.9.2"
+  },
+  "peerDependencies": {
+    "@strapi/sdk-plugin": "^5.3.2",
+    "@strapi/strapi": "^5.23.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.1",
+    "styled-components": "^6.1.19"
+  },
+  "strapi": {
+    "kind": "plugin",
+    "name": "mckay-ai",
+    "displayName": "mckay's ai assistant",
+    "description": "mckay's ai assistant"
+  },
+  "name": "mckay-ai",
+  "description": "AI assistant for the Strapi admin: polish, translate, illustrate and generate content from the entry editor, wired to Dify workflows.",
+  "license": "MIT",
+  "author": "McKay <daibinhua888@163.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/McKayDai-MKD/strapi-ai-assistant.git"
+  }
+}

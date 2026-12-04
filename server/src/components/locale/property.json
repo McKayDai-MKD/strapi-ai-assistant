@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_locale_properties",
+  "modelName": "property",
+  "uid": "mckay-ai.property",
+  "category": "mckay-ai",
+  "info": {
+    "displayName": "PropertyName"
+  },
+  "options": {},
+  "attributes": {
+    "PropertyName": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "config": {}
+}

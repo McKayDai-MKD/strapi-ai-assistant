@@ -1,0 +1,28 @@
+{
+  "kind": "singleType",
+  "collectionName": "translate_settings",
+  "info": {
+    "singularName": "translate-setting",
+    "pluralName": "translate-settings",
+    "displayName": "[McKayAI]翻译设置"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "CollectionDefines": {
+      "type": "component",
+      "component": "mckay-ai.collection-define",
+      "repeatable": true
+    },
+    "Title": {
+      "type": "string"
+    },
+    "GlobalForceDontTranslateProperties": {
+      "type": "component",
+      "component": "mckay-ai.property",
+      "repeatable": true
+    }
+  }
+}

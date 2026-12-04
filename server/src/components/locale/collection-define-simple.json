@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_locale_collection_define-simples",
+  "modelName": "collection-define-simple",
+  "uid": "mckay-ai.collection-define-simple",
+  "category": "mckay-ai",
+  "info": {
+    "displayName": "CollectionDefineSimple"
+  },
+  "options": {},
+  "attributes": {
+    "UID": {
+      "type": "string",
+      "required": true
+    },
+    "Position": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "list-view",
+        "edit-view"
+      ]
+    },
+    "Width": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "Full",
+        "Fit Text"
+      ]
+    }
+  },
+  "config": {}
+}
